@@ -14,7 +14,7 @@ The Mower Force will:
 -Revive each other if they go down (a yellow rising "revive" effect shows this). In combat they are less likely to revive. Note: they cannot not revive you (the player).
 -Teleport behind you if they can't see you for a little while, aren't too close, and aren't in combat.
  When they do this, they won't move for 3 seconds and can be walked/shot through (so they don't block you).
- There is a white "teleport" circle effect at their feet while they are teleporting, and they are transparent.
+ While teleporting, they will be transparent and have a white "teleport" circle effect at their feet.
  Basically if you lose them, try moving on and they will be with you again! Unless they are down somewhere and need to be revived.
 -Grace will heal everyone. She will heal everyone to full health out of combat, and heals the injured mid-combat.
 
