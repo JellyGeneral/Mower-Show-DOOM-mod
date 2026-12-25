@@ -1,0 +1,38 @@
+========================================================================================
+If you're not familiar with playing DOOM, you can follow the below steps to get started!
+========================================================================================
+
+#1
+You need a modern source port to play DOOM on. You can download one here: https://zdoom.org/downloads
+On this page, there are 4 big images. I use the top left one: UZDoom (it has the blue "shield" logo).
+Download this zipped file and extract it somewhere on your computer.
+
+#2
+You need to legally own DOOM or DOOM II.
+You can buy it on Steam: https://store.steampowered.com/app/2280/DOOM_DOOM_II/
+
+#3
+Download the file from this GitHub - MowerForce_v0.1.pk3 and place it in the UZDoom folder from step 1.
+Now click and drag MowerForce_v0.1.pk3 over uzdoom.exe and it will run UZDoom with the MowerForce mod!
+A menu will pop up, please see #4.
+
+#4
+If you bought DOOM from Steam, UZDoom should auto detect that you own it.
+
+---If a list of games pops up to play (with "The Ultimate DOOM", "Doom 2: Hell on Earth", etc) - great!
+   I recommend clicking "The Ultimate DOOM" and then 'Play Game' in the bottom left. It will load the original DOOM levels!
+---If it says you need to own DOOM, you'll need to place files DOOM.WAD and DOOM2.WAD in the UZDoom folder. These should have come with your purchase of DOOM.
+
+And that's it! You can customize settings in UZDoom by going to OPTIONS. But there are many settings and it's easy to get overwhelmed.
+It's probably not very important to change anything unless there's something specific you want to change. 
+
+The controls start out as:
+W A S D = move
+mouse === look around
+E ======= use
+shift === sprint (caps lock toggles sprint on/off)
+tab ===== open/close map
+
+The Mower Force cannot pick you (the player) up if you die. But you can open the console (~ key) and type 'resurrect' (no quotes) to revive yourself if you want!
+
+And that's it to get you started!
