@@ -11,8 +11,8 @@ Just download MowerForce_v01.pk3 and use it with your DOOM source port! If you'r
 The Mower Force will:
 =====================
 -Run to follow you when too far away.
--They will revive each other if they go down (a yellow rising "revive" effect shows this). In combat they are less likely to revive. Note: they cannot not revive you (the player).
--They will teleport behind you if they can't see you for a little while, aren't too close, and aren't in combat.
+-Revive each other if they go down (a yellow rising "revive" effect shows this). In combat they are less likely to revive. Note: they cannot not revive you (the player).
+-Teleport behind you if they can't see you for a little while, aren't too close, and aren't in combat.
  When they do this, they won't move for 3 seconds and can be walked/shot through. This is so you don't get blocked by them and face rocket yourself.
  There is a white "teleport" circle effect at their feet while they are teleporting, and they are transparent.
  Basically if you lose them, try moving on and they will be with you again! Unless they are down somewhere and need to be revived.
